@@ -1,0 +1,6 @@
+{
+  "name": "NexusOps — Solo AI Agency OS",
+  "description": "Ultra-low-cost autonomous multi-agent operating system for a solo AI automation agency with a CEO Coordinator, 4-stage department pipelines, tiered Gemini Flash-Lite routing, and a single final approval gate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
